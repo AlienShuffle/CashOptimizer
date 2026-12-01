@@ -5244,7 +5244,7 @@
   {
     "ticker": "USFR",
     "source": "Wisdomtree yields",
-    "timestamp": "2026-11-28T05:26:33.775Z",
+    "timestamp": "2026-11-28T14:02:39.833Z",
     "accountType": "USFRWisdomTree Floating Rate Treasury Fund",
     "asOfDate": "2026-11-27",
     "aum": 22353032560,
@@ -5254,6 +5254,20 @@
     "weightedAverageCoupon": 0.043,
     "durationYears": 0.02,
     "maturityYears": 1.49,
+    "expenseRatio": 0.0015
+  },
+  {
+    "ticker": "USFR",
+    "source": "Wisdomtree yields",
+    "timestamp": "2026-12-01T02:12:01.846Z",
+    "accountType": "USFRWisdomTree Floating Rate Treasury Fund",
+    "asOfDate": "2026-11-30",
+    "aum": 22434530020,
+    "thirtyDayYield": 0.04,
+    "yieldToMaturity": 0.0427,
+    "weightedAverageCoupon": 0.043,
+    "durationYears": 0.02,
+    "maturityYears": 1.51,
     "expenseRatio": 0.0015
   }
 ]
