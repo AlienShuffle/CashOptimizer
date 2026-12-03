@@ -17,7 +17,7 @@
   {
     "ticker": "BIL",
     "source": "ssga",
-    "timestamp": "2026-12-02T19:50:23.574Z",
+    "timestamp": "2026-12-03T08:18:32.002Z",
     "thirtyDayYield": 0.0395,
     "asOfDate": "2026-12-01",
     "weightedAverageCoupon": 0,
@@ -26,8 +26,8 @@
     "yieldToWorst": 0.0422,
     "yieldToMaturity": 0.0422,
     "distributionYield": 0.0369,
-    "nav": 91.38,
-    "aum": 51385940000,
+    "nav": 91.39,
+    "aum": 51473040000,
     "expenseRatio": 0.001352,
     "fundName": "State Street® SPDR® Bloomberg 1-3 Month T-Bill ETF"
   },
@@ -241,7 +241,7 @@
   {
     "ticker": "SPTI",
     "source": "ssga",
-    "timestamp": "2026-12-02T19:50:26.657Z",
+    "timestamp": "2026-12-03T08:18:34.916Z",
     "thirtyDayYield": 0.0488,
     "asOfDate": "2026-12-01",
     "weightedAverageCoupon": 0.0378,
@@ -250,8 +250,8 @@
     "yieldToWorst": 0.0493,
     "yieldToMaturity": 0.0493,
     "distributionYield": 0.0403,
-    "nav": 27.47,
-    "aum": 12996770000,
+    "nav": 27.44,
+    "aum": 12982190000,
     "expenseRatio": 0.0003,
     "fundName": "State Street® SPDR® Portfolio Intermediate Term Treasury Index ETF"
   },
@@ -399,50 +399,42 @@
   {
     "ticker": "VGIT",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-02T13:19:16.895Z",
+    "timestamp": "2026-12-03T08:16:41.486Z",
     "accountType": "Vanguard Intermediate-Term Treasury ETF",
     "thirtyDayYield": 0.0482,
-    "asOfDate": "2026-11-30",
-    "nav": 57.07,
-    "distributionYield": 0.0398,
-    "yieldToMaturity": 0.048,
-    "yieldToWorst": 0.048
+    "asOfDate": "2026-12-01",
+    "nav": 57.01,
+    "distributionYield": 0.0398
   },
   {
     "ticker": "VGLT",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-02T13:19:24.674Z",
+    "timestamp": "2026-12-03T08:16:49.532Z",
     "accountType": "Vanguard Long-Term Treasury ETF",
-    "thirtyDayYield": 0.0536,
-    "asOfDate": "2026-11-30",
-    "nav": 51.32,
-    "distributionYield": 0.0472,
-    "yieldToMaturity": 0.0534,
-    "yieldToWorst": 0.0534
+    "thirtyDayYield": 0.0535,
+    "asOfDate": "2026-12-01",
+    "nav": 51.26,
+    "distributionYield": 0.0472
   },
   {
     "ticker": "VGMS",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-02T13:19:32.191Z",
+    "timestamp": "2026-12-03T08:16:56.823Z",
     "accountType": "Vanguard Multi-Sector Income Bond ETF",
-    "thirtyDayYield": 0.0627,
-    "asOfDate": "2026-11-30",
-    "nav": 49.19,
-    "distributionYield": 0.0472,
-    "yieldToMaturity": 0.0696,
-    "yieldToWorst": 0.0693
+    "thirtyDayYield": 0.0624,
+    "asOfDate": "2026-12-01",
+    "nav": 49.18,
+    "distributionYield": 0.0472
   },
   {
     "ticker": "VGSH",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-02T13:19:38.633Z",
+    "timestamp": "2026-12-03T08:17:03.919Z",
     "accountType": "Vanguard Short-Term Treasury ETF",
-    "thirtyDayYield": 0.0469,
-    "asOfDate": "2026-11-30",
-    "nav": 57.5,
-    "distributionYield": 0.0374,
-    "yieldToMaturity": 0.0474,
-    "yieldToWorst": 0.0474
+    "thirtyDayYield": 0.047,
+    "asOfDate": "2026-12-01",
+    "nav": 57.48,
+    "distributionYield": 0.0374
   },
   {
     "ticker": "VGUS",
