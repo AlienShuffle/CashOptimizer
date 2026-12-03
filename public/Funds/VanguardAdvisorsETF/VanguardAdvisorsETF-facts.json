@@ -1,49 +1,50 @@
 [
   {
-    "ticker": "VCLT",
+    "ticker": "VGIT",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-03T16:55:20.941Z",
-    "accountType": "Vanguard Long-Term Corporate Bond ETF",
-    "thirtyDayYield": 0.0641,
+    "timestamp": "2026-12-03T17:59:06.253Z",
+    "accountType": "Vanguard Intermediate-Term Treasury ETF",
+    "thirtyDayYield": 0.0482,
     "asOfDate": "2026-12-01",
-    "nav": 69.16,
-    "distributionYield": 0.06,
-    "yieldToMaturity": 0.0649,
-    "yieldToWorst": 0.0649
+    "nav": 57.01,
+    "distributionYield": 0.0398,
+    "yieldToMaturity": 0.0493,
+    "yieldToWorst": 0.0493
   },
   {
-    "ticker": "VCRB",
+    "ticker": "VGLT",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-03T16:55:28.431Z",
-    "accountType": "Vanguard Core Bond ETF",
-    "thirtyDayYield": 0.0525,
+    "timestamp": "2026-12-03T17:59:14.414Z",
+    "accountType": "Vanguard Long-Term Treasury ETF",
+    "thirtyDayYield": 0.0535,
     "asOfDate": "2026-12-01",
-    "nav": 73.83,
-    "distributionYield": 0.0455,
-    "yieldToMaturity": 0.0585,
-    "yieldToWorst": 0.0584
+    "nav": 51.26,
+    "distributionYield": 0.0472,
+    "yieldToMaturity": 0.0545,
+    "yieldToWorst": 0.0545
   },
   {
-    "ticker": "VCRM",
+    "ticker": "VGMS",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-03T16:55:35.798Z",
-    "accountType": "Vanguard Core Tax-Exempt Bond ETF",
-    "thirtyDayYield": 0.0428,
+    "timestamp": "2026-12-03T17:59:21.446Z",
+    "accountType": "Vanguard Multi-Sector Income Bond ETF",
+    "thirtyDayYield": 0.0624,
     "asOfDate": "2026-12-01",
-    "nav": 73.36,
-    "distributionYield": 0.0335,
-    "yieldToWorst": 0.047
+    "nav": 49.18,
+    "distributionYield": 0.0472,
+    "yieldToMaturity": 0.0702,
+    "yieldToWorst": 0.0699
   },
   {
-    "ticker": "VCSH",
+    "ticker": "VGSH",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-03T16:55:42.753Z",
-    "accountType": "Vanguard Short-Term Corporate Bond ETF",
-    "thirtyDayYield": 0.054,
+    "timestamp": "2026-12-03T17:59:27.817Z",
+    "accountType": "Vanguard Short-Term Treasury ETF",
+    "thirtyDayYield": 0.047,
     "asOfDate": "2026-12-01",
-    "nav": 77.12,
-    "distributionYield": 0.0449,
-    "yieldToMaturity": 0.0561,
-    "yieldToWorst": 0.0559
+    "nav": 57.48,
+    "distributionYield": 0.0374,
+    "yieldToMaturity": 0.0484,
+    "yieldToWorst": 0.0484
   }
 ]
