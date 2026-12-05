@@ -2436,13 +2436,25 @@
   {
     "ticker": "VCSH",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-04T12:13:10.346Z",
+    "timestamp": "2026-12-04T21:55:56.479Z",
     "accountType": "Vanguard Short-Term Corporate Bond ETF",
     "thirtyDayYield": 0.0544,
     "asOfDate": "2026-12-02",
     "nav": 77.14,
     "distributionYield": 0.0449,
     "yieldToMaturity": 0.0564,
+    "yieldToWorst": 0.0561
+  },
+  {
+    "ticker": "VCSH",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-05T07:38:33.173Z",
+    "accountType": "Vanguard Short-Term Corporate Bond ETF",
+    "thirtyDayYield": 0.0545,
+    "asOfDate": "2026-12-03",
+    "nav": 77.28,
+    "distributionYield": 0.0449,
+    "yieldToMaturity": 0.0563,
     "yieldToWorst": 0.0561
   }
 ]
