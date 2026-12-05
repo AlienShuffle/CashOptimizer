@@ -1,47 +1,46 @@
 [
   {
-    "ticker": "VTEI",
+    "ticker": "VUSB",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-05T02:14:02.640Z",
-    "accountType": "Vanguard Intermediate-Term Tax-Exempt Bond ETF",
-    "thirtyDayYield": 0.0361,
+    "timestamp": "2026-12-05T03:18:11.556Z",
+    "accountType": "Vanguard Ultra-Short Bond ETF",
+    "thirtyDayYield": 0.0489,
     "asOfDate": "2026-12-02",
-    "nav": 97.98,
-    "distributionYield": 0.0287,
-    "yieldToWorst": 0.0377
+    "nav": 49.36,
+    "distributionYield": 0.0421,
+    "yieldToMaturity": 0.0535,
+    "yieldToWorst": 0.0531
   },
   {
-    "ticker": "VTEL",
+    "ticker": "VWOB",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-05T02:14:10.939Z",
-    "accountType": "Vanguard Long-Term Tax-Exempt Bond ETF",
-    "thirtyDayYield": 0.0454,
+    "timestamp": "2026-12-05T03:18:18.413Z",
+    "accountType": "Vanguard Emerging Markets Government Bond ETF",
+    "thirtyDayYield": 0.0686,
     "asOfDate": "2026-12-02",
-    "nav": 98.78,
-    "distributionYield": 0.0389,
-    "yieldToWorst": 0.0473
+    "nav": 62.56,
+    "distributionYield": 0.0587,
+    "yieldToMaturity": 0.0722,
+    "yieldToWorst": 0.0722
   },
   {
-    "ticker": "VTES",
+    "ticker": "VTIP",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-05T02:14:17.781Z",
-    "accountType": "Vanguard Short-Term Tax-Exempt Bond ETF",
-    "thirtyDayYield": 0.0307,
-    "asOfDate": "2026-12-02",
-    "nav": 99.95,
-    "distributionYield": 0.0266,
-    "yieldToWorst": 0.0321
+    "timestamp": "2026-12-05T03:17:57.291Z",
+    "accountType": "Vanguard Short-Term Inflation-Protected Securities ETF",
+    "thirtyDayYield": 0.0274,
+    "asOfDate": "2026-12-03",
+    "nav": 48.58,
+    "yieldToMaturity": 0.02
   },
   {
-    "ticker": "VTG",
+    "ticker": "VTP",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-05T02:14:24.933Z",
-    "accountType": "Vanguard Total Treasury ETF",
-    "thirtyDayYield": 0.0494,
-    "asOfDate": "2026-12-02",
-    "nav": 72.99,
-    "distributionYield": 0.0412,
-    "yieldToMaturity": 0.0503,
-    "yieldToWorst": 0.0503
+    "timestamp": "2026-12-05T03:18:04.937Z",
+    "accountType": "Vanguard Total Inflation-Protected Securities ETF",
+    "thirtyDayYield": 0.0273,
+    "asOfDate": "2026-12-03",
+    "nav": 72.88,
+    "yieldToMaturity": 0.02
   }
 ]
