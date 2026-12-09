@@ -405,40 +405,40 @@
     "timestamp": "2026-12-09T02:51:14.641Z"
   },
   {
-    "accountType": "Int-Term Tax-Ex Bd ETF",
-    "asOfDate": "2026-12-04",
-    "nav": 98,
-    "thirtyDayYield": 0.0362,
-    "source": "Vanguard.com ETF",
     "ticker": "VTEI",
-    "timestamp": "2026-12-09T01:47:04.404Z"
+    "accountType": "Vanguard Intermediate-Term Tax-Exempt Bond ETF",
+    "nav": 97.81,
+    "thirtyDayYield": 0.0362,
+    "asOfDate": "2026-12-04",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-09T03:57:10.123Z"
   },
   {
-    "accountType": "VG LT Tax Exempt Bond ETF",
-    "asOfDate": "2026-12-04",
-    "nav": 98.52,
-    "thirtyDayYield": 0.0454,
-    "source": "Vanguard.com ETF",
     "ticker": "VTEL",
-    "timestamp": "2026-12-09T01:47:04.404Z"
+    "accountType": "Vanguard Long-Term Tax-Exempt Bond ETF",
+    "nav": 98.5,
+    "thirtyDayYield": 0.0454,
+    "asOfDate": "2026-12-04",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-09T03:57:10.123Z"
   },
   {
-    "accountType": "Short-Term Tax-Ex Bnd ETF",
-    "asOfDate": "2026-12-04",
-    "nav": 99.89,
-    "thirtyDayYield": 0.0308,
-    "source": "Vanguard.com ETF",
     "ticker": "VTES",
-    "timestamp": "2026-12-09T01:47:04.404Z"
+    "accountType": "Vanguard Short-Term Tax-Exempt Bond ETF",
+    "nav": 99.9,
+    "thirtyDayYield": 0.0308,
+    "asOfDate": "2026-12-04",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-09T03:57:10.123Z"
   },
   {
-    "accountType": "Total Treasury ETF",
-    "asOfDate": "2026-12-04",
-    "nav": 73.1,
-    "thirtyDayYield": 0.0496,
-    "source": "Vanguard.com ETF",
     "ticker": "VTG",
-    "timestamp": "2026-12-09T01:47:04.404Z"
+    "accountType": "Vanguard Total Treasury ETF",
+    "nav": 72.99,
+    "thirtyDayYield": 0.0496,
+    "asOfDate": "2026-12-04",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-09T03:57:10.123Z"
   },
   {
     "accountType": "STerm InflatPro Sec ETF",
@@ -481,13 +481,14 @@
     "thirtyDayYield": 0.0413,
     "asOfDate": "2026-11-30",
     "source": "bloxx",
-    "timestamp": "2026-12-08T19:35:54.483Z"
+    "timestamp": "2026-12-09T03:57:26.750Z"
   },
   {
     "ticker": "XONE",
+    "accountType": "BondBloxx Bloomberg One Year Target Duration US Treasury ETF",
     "thirtyDayYield": 0.0453,
     "asOfDate": "2026-11-30",
     "source": "bloxx",
-    "timestamp": "2026-12-08T19:35:54.483Z"
+    "timestamp": "2026-12-09T03:57:26.750Z"
   }
 ]
