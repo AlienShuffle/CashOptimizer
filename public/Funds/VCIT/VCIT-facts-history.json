@@ -2461,13 +2461,25 @@
   {
     "ticker": "VCIT",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-08T12:00:27.724Z",
+    "timestamp": "2026-12-08T21:42:59.285Z",
     "accountType": "Vanguard Intermediate-Term Corporate Bond ETF",
     "thirtyDayYield": 0.0597,
     "asOfDate": "2026-12-04",
     "nav": 78.9,
     "distributionYield": 0.0507,
     "yieldToMaturity": 0.0596,
+    "yieldToWorst": 0.0595
+  },
+  {
+    "ticker": "VCIT",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-09T08:15:15.901Z",
+    "accountType": "Vanguard Intermediate-Term Corporate Bond ETF",
+    "thirtyDayYield": 0.0597,
+    "asOfDate": "2026-12-07",
+    "nav": 78.87,
+    "distributionYield": 0.0507,
+    "yieldToMaturity": 0.0597,
     "yieldToWorst": 0.0595
   }
 ]
