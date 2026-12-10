@@ -2,194 +2,124 @@
   "asOfDate": "2026-12-09",
   "basis": "FedInvest-bid-settle",
   "settleDate": "2026-12-09",
-  "forwardDate": "2027-01-01",
+  "forwardDate": "2027-02-01",
   "priceSide": "bid",
   "method": "Svensson",
   "params": [
-    -0.09101928703777522,
-    0.13452786312047263,
-    0.08848868385222944,
-    0.41125308778689995,
-    2.833220941581078,
-    17.287746075067936
+    -0.09157682269916897,
+    0.13510214812699883,
+    0.08865283769485634,
+    0.4127190938220625,
+    2.8400456183748983,
+    17.30167380414304
   ],
-  "objective": 1.1321866386803634,
-  "bondsUsed": 366,
+  "objective": 1.1294436105729742,
+  "bondsUsed": 365,
   "excluded": [
-    {
-      "cusip": "912797WN3",
-      "maturity": "2027-01-05",
-      "coupon": 0,
-      "ytm": 0.0416,
-      "deviationBp": -22.5
-    },
-    {
-      "cusip": "912797VS3",
-      "maturity": "2027-01-07",
-      "coupon": 0,
-      "ytm": 0.04191,
-      "deviationBp": -19.7
-    },
-    {
-      "cusip": "912797WP8",
-      "maturity": "2027-01-12",
-      "coupon": 0,
-      "ytm": 0.04173,
-      "deviationBp": -22.1
-    },
-    {
-      "cusip": "912797VT1",
-      "maturity": "2027-01-14",
-      "coupon": 0,
-      "ytm": 0.04195,
-      "deviationBp": -20.1
-    },
-    {
-      "cusip": "91282CJT9",
-      "maturity": "2027-01-15",
-      "coupon": 0.04,
-      "ytm": 0.0428,
-      "deviationBp": -19.3
-    },
-    {
-      "cusip": "912797WQ6",
-      "maturity": "2027-01-19",
-      "coupon": 0,
-      "ytm": 0.04197,
-      "deviationBp": -20.5
-    },
-    {
-      "cusip": "912797TM9",
-      "maturity": "2027-01-21",
-      "coupon": 0,
-      "ytm": 0.04208,
-      "deviationBp": -19.7
-    },
-    {
-      "cusip": "912797WR4",
-      "maturity": "2027-01-26",
-      "coupon": 0,
-      "ytm": 0.04211,
-      "deviationBp": -20
-    },
-    {
-      "cusip": "912797VU8",
-      "maturity": "2027-01-28",
-      "coupon": 0,
-      "ytm": 0.04201,
-      "deviationBp": -21.2
-    },
-    {
-      "cusip": "91282CMH1",
-      "maturity": "2027-01-31",
-      "coupon": 0.04125,
-      "ytm": 0.04313,
-      "deviationBp": -17.6
-    },
     {
       "cusip": "912797WS2",
       "maturity": "2027-02-02",
       "coupon": 0,
       "ytm": 0.04245,
-      "deviationBp": -17.4
+      "deviationBp": -17.6
     },
     {
       "cusip": "912797VV6",
       "maturity": "2027-02-04",
       "coupon": 0,
       "ytm": 0.04246,
-      "deviationBp": -17.6
+      "deviationBp": -17.7
     },
     {
       "cusip": "912797WY9",
       "maturity": "2027-02-09",
       "coupon": 0,
       "ytm": 0.04259,
-      "deviationBp": -16.9
+      "deviationBp": -17
     },
     {
       "cusip": "912797WB9",
       "maturity": "2027-02-11",
       "coupon": 0,
       "ytm": 0.04259,
-      "deviationBp": -17.1
+      "deviationBp": -17.2
     },
     {
       "cusip": "912810EZ7",
       "maturity": "2027-02-15",
       "coupon": 0.06625,
       "ytm": 0.04855,
-      "deviationBp": 35.2
+      "deviationBp": 35.1
     },
     {
       "cusip": "912828V98",
       "maturity": "2027-02-15",
       "coupon": 0.0225,
       "ytm": 0.04294,
-      "deviationBp": -20.9
+      "deviationBp": -21
     },
     {
       "cusip": "91282CKA8",
       "maturity": "2027-02-15",
       "coupon": 0.04125,
       "ytm": 0.04269,
-      "deviationBp": -23.4
+      "deviationBp": -23.5
     },
     {
       "cusip": "912797WZ6",
       "maturity": "2027-02-16",
       "coupon": 0,
       "ytm": 0.04272,
-      "deviationBp": -16.4
+      "deviationBp": -16.5
     },
     {
       "cusip": "912797TV9",
       "maturity": "2027-02-18",
       "coupon": 0,
       "ytm": 0.04273,
-      "deviationBp": -16.5
+      "deviationBp": -16.7
     },
     {
       "cusip": "912797XA0",
       "maturity": "2027-02-23",
       "coupon": 0,
       "ytm": 0.04276,
-      "deviationBp": -16.8
+      "deviationBp": -16.9
     },
     {
       "cusip": "912797WC7",
       "maturity": "2027-02-25",
       "coupon": 0,
       "ytm": 0.04287,
-      "deviationBp": -16
+      "deviationBp": -16.1
     },
     {
       "cusip": "912828ZB9",
       "maturity": "2027-02-28",
       "coupon": 0.01125,
       "ytm": 0.0429,
-      "deviationBp": -22.5
+      "deviationBp": -22.6
     },
     {
       "cusip": "912810FA1",
       "maturity": "2027-08-15",
       "coupon": 0.06375,
       "ytm": 0.04766,
-      "deviationBp": 17.9
+      "deviationBp": 17.8
     },
     {
       "cusip": "912810FB9",
       "maturity": "2027-11-15",
       "coupon": 0.06125,
       "ytm": 0.04839,
-      "deviationBp": 18.1
+      "deviationBp": 18
     },
     {
       "cusip": "912810FT0",
       "maturity": "2036-02-15",
       "coupon": 0.045,
       "ytm": 0.04749,
-      "deviationBp": -18.6
+      "deviationBp": -18.7
     },
     {
       "cusip": "912810PT9",
@@ -207,12 +137,6 @@
     }
   ],
   "fitBonds": [
-    {
-      "cusip": "912828Z78",
-      "maturity": "2027-01-31",
-      "coupon": 0.015,
-      "ytm": 0.04348
-    },
     {
       "cusip": "91282CEC1",
       "maturity": "2027-02-28",
@@ -2408,58 +2332,58 @@
     {
       "term": 0.5,
       "date": "2027-06-09",
-      "zeroCc": 0.04508,
-      "zeroBey": 0.0456,
-      "discountFactor": 0.97777
+      "zeroCc": 0.04509,
+      "zeroBey": 0.04561,
+      "discountFactor": 0.977766
     },
     {
       "term": 1,
       "date": "2027-12-09",
-      "zeroCc": 0.04616,
+      "zeroCc": 0.04617,
       "zeroBey": 0.0467,
-      "discountFactor": 0.954888
+      "discountFactor": 0.954884
     },
     {
       "term": 1.5,
       "date": "2028-06-09",
       "zeroCc": 0.04686,
       "zeroBey": 0.04742,
-      "discountFactor": 0.932058
+      "discountFactor": 0.932057
     },
     {
       "term": 2,
       "date": "2028-12-09",
       "zeroCc": 0.0473,
       "zeroBey": 0.04786,
-      "discountFactor": 0.909623
+      "discountFactor": 0.909625
     },
     {
       "term": 2.5,
       "date": "2029-06-09",
       "zeroCc": 0.04754,
       "zeroBey": 0.04811,
-      "discountFactor": 0.887877
+      "discountFactor": 0.88788
     },
     {
       "term": 3,
       "date": "2029-12-09",
-      "zeroCc": 0.04767,
+      "zeroCc": 0.04766,
       "zeroBey": 0.04824,
-      "discountFactor": 0.866642
+      "discountFactor": 0.866646
     },
     {
       "term": 3.5,
       "date": "2030-06-09",
       "zeroCc": 0.04771,
       "zeroBey": 0.04829,
-      "discountFactor": 0.846147
+      "discountFactor": 0.84615
     },
     {
       "term": 4,
       "date": "2030-12-09",
       "zeroCc": 0.04772,
       "zeroBey": 0.0483,
-      "discountFactor": 0.826117
+      "discountFactor": 0.826119
     },
     {
       "term": 4.5,
@@ -2473,77 +2397,77 @@
       "date": "2031-12-09",
       "zeroCc": 0.04772,
       "zeroBey": 0.04829,
-      "discountFactor": 0.787625
+      "discountFactor": 0.787624
     },
     {
       "term": 5.5,
       "date": "2032-06-09",
       "zeroCc": 0.04774,
       "zeroBey": 0.04832,
-      "discountFactor": 0.76891
+      "discountFactor": 0.768908
     },
     {
       "term": 6,
       "date": "2032-12-09",
       "zeroCc": 0.04779,
       "zeroBey": 0.04837,
-      "discountFactor": 0.750496
+      "discountFactor": 0.750492
     },
     {
       "term": 6.5,
       "date": "2033-06-09",
       "zeroCc": 0.04788,
-      "zeroBey": 0.04845,
-      "discountFactor": 0.732424
+      "zeroBey": 0.04846,
+      "discountFactor": 0.732419
     },
     {
       "term": 7,
       "date": "2033-12-09",
       "zeroCc": 0.048,
       "zeroBey": 0.04858,
-      "discountFactor": 0.714455
+      "discountFactor": 0.714449
     },
     {
       "term": 7.5,
       "date": "2034-06-09",
       "zeroCc": 0.04815,
-      "zeroBey": 0.04873,
-      "discountFactor": 0.696752
+      "zeroBey": 0.04874,
+      "discountFactor": 0.696747
     },
     {
       "term": 8,
       "date": "2034-12-09",
       "zeroCc": 0.04834,
       "zeroBey": 0.04893,
-      "discountFactor": 0.679103
+      "discountFactor": 0.679097
     },
     {
       "term": 8.5,
       "date": "2035-06-09",
       "zeroCc": 0.04856,
-      "zeroBey": 0.04915,
-      "discountFactor": 0.661689
+      "zeroBey": 0.04916,
+      "discountFactor": 0.661685
     },
     {
       "term": 9,
       "date": "2035-12-09",
       "zeroCc": 0.04881,
       "zeroBey": 0.04941,
-      "discountFactor": 0.64432
+      "discountFactor": 0.644317
     },
     {
       "term": 9.5,
       "date": "2036-06-09",
       "zeroCc": 0.04909,
       "zeroBey": 0.04969,
-      "discountFactor": 0.627099
+      "discountFactor": 0.627096
     },
     {
       "term": 10,
       "date": "2036-12-09",
       "zeroCc": 0.04938,
       "zeroBey": 0.05,
-      "discountFactor": 0.610039
+      "discountFactor": 0.610037
     },
     {
       "term": 10.5,
@@ -2557,98 +2481,98 @@
       "date": "2037-12-09",
       "zeroCc": 0.05002,
       "zeroBey": 0.05065,
-      "discountFactor": 0.576567
+      "discountFactor": 0.576568
     },
     {
       "term": 11.5,
       "date": "2038-06-09",
       "zeroCc": 0.05036,
       "zeroBey": 0.051,
-      "discountFactor": 0.560198
+      "discountFactor": 0.5602
     },
     {
       "term": 12,
       "date": "2038-12-09",
       "zeroCc": 0.0507,
       "zeroBey": 0.05135,
-      "discountFactor": 0.543986
+      "discountFactor": 0.543989
     },
     {
       "term": 12.5,
       "date": "2039-06-09",
       "zeroCc": 0.05104,
       "zeroBey": 0.0517,
-      "discountFactor": 0.528133
+      "discountFactor": 0.528137
     },
     {
       "term": 13,
       "date": "2039-12-09",
       "zeroCc": 0.05139,
       "zeroBey": 0.05205,
-      "discountFactor": 0.512489
+      "discountFactor": 0.512494
     },
     {
       "term": 13.5,
       "date": "2040-06-09",
       "zeroCc": 0.05173,
       "zeroBey": 0.0524,
-      "discountFactor": 0.497163
+      "discountFactor": 0.497169
     },
     {
       "term": 14,
       "date": "2040-12-09",
       "zeroCc": 0.05206,
-      "zeroBey": 0.05275,
-      "discountFactor": 0.482178
+      "zeroBey": 0.05274,
+      "discountFactor": 0.482183
     },
     {
       "term": 14.5,
       "date": "2041-06-09",
       "zeroCc": 0.05238,
       "zeroBey": 0.05308,
-      "discountFactor": 0.46763
+      "discountFactor": 0.467636
     },
     {
       "term": 15,
       "date": "2041-12-09",
       "zeroCc": 0.0527,
       "zeroBey": 0.0534,
-      "discountFactor": 0.453377
+      "discountFactor": 0.453382
     },
     {
       "term": 15.5,
       "date": "2042-06-09",
       "zeroCc": 0.05299,
       "zeroBey": 0.0537,
-      "discountFactor": 0.439588
+      "discountFactor": 0.439593
     },
     {
       "term": 16,
       "date": "2042-12-09",
       "zeroCc": 0.05328,
       "zeroBey": 0.05399,
-      "discountFactor": 0.426124
+      "discountFactor": 0.426128
     },
     {
       "term": 16.5,
       "date": "2043-06-09",
       "zeroCc": 0.05354,
       "zeroBey": 0.05427,
-      "discountFactor": 0.41314
+      "discountFactor": 0.413143
     },
     {
       "term": 17,
       "date": "2043-12-09",
       "zeroCc": 0.05379,
       "zeroBey": 0.05452,
-      "discountFactor": 0.400501
+      "discountFactor": 0.400503
     },
     {
       "term": 17.5,
       "date": "2044-06-09",
       "zeroCc": 0.05402,
       "zeroBey": 0.05476,
-      "discountFactor": 0.388284
+      "discountFactor": 0.388285
     },
     {
       "term": 18,
@@ -2662,119 +2586,119 @@
       "date": "2045-06-09",
       "zeroCc": 0.05442,
       "zeroBey": 0.05516,
-      "discountFactor": 0.365183
+      "discountFactor": 0.365182
     },
     {
       "term": 19,
       "date": "2045-12-09",
       "zeroCc": 0.05458,
       "zeroBey": 0.05533,
-      "discountFactor": 0.354236
+      "discountFactor": 0.354234
     },
     {
       "term": 19.5,
       "date": "2046-06-09",
       "zeroCc": 0.05472,
       "zeroBey": 0.05548,
-      "discountFactor": 0.343765
+      "discountFactor": 0.343762
     },
     {
       "term": 20,
       "date": "2046-12-09",
       "zeroCc": 0.05485,
       "zeroBey": 0.0556,
-      "discountFactor": 0.333651
+      "discountFactor": 0.333647
     },
     {
       "term": 20.5,
       "date": "2047-06-09",
       "zeroCc": 0.05494,
-      "zeroBey": 0.0557,
-      "discountFactor": 0.323999
+      "zeroBey": 0.05571,
+      "discountFactor": 0.323995
     },
     {
       "term": 21,
       "date": "2047-12-09",
       "zeroCc": 0.05502,
       "zeroBey": 0.05578,
-      "discountFactor": 0.314696
+      "discountFactor": 0.314691
     },
     {
       "term": 21.5,
       "date": "2048-06-09",
       "zeroCc": 0.05507,
       "zeroBey": 0.05584,
-      "discountFactor": 0.305789
+      "discountFactor": 0.305783
     },
     {
       "term": 22,
       "date": "2048-12-09",
       "zeroCc": 0.0551,
       "zeroBey": 0.05587,
-      "discountFactor": 0.297268
+      "discountFactor": 0.297262
     },
     {
       "term": 22.5,
       "date": "2049-06-09",
       "zeroCc": 0.05511,
       "zeroBey": 0.05587,
-      "discountFactor": 0.289168
+      "discountFactor": 0.289162
     },
     {
       "term": 23,
       "date": "2049-12-09",
       "zeroCc": 0.05509,
       "zeroBey": 0.05586,
-      "discountFactor": 0.281391
+      "discountFactor": 0.281384
     },
     {
       "term": 23.5,
       "date": "2050-06-09",
       "zeroCc": 0.05505,
       "zeroBey": 0.05582,
-      "discountFactor": 0.274012
+      "discountFactor": 0.274005
     },
     {
       "term": 24,
       "date": "2050-12-09",
       "zeroCc": 0.05499,
       "zeroBey": 0.05576,
-      "discountFactor": 0.266938
+      "discountFactor": 0.266932
     },
     {
       "term": 24.5,
       "date": "2051-06-09",
       "zeroCc": 0.05491,
       "zeroBey": 0.05567,
-      "discountFactor": 0.260238
+      "discountFactor": 0.260232
     },
     {
       "term": 25,
       "date": "2051-12-09",
       "zeroCc": 0.05481,
       "zeroBey": 0.05557,
-      "discountFactor": 0.253827
+      "discountFactor": 0.253822
     },
     {
       "term": 25.5,
       "date": "2052-06-09",
       "zeroCc": 0.05468,
       "zeroBey": 0.05544,
-      "discountFactor": 0.247732
+      "discountFactor": 0.247728
     },
     {
       "term": 26,
       "date": "2052-12-09",
       "zeroCc": 0.05454,
       "zeroBey": 0.05529,
-      "discountFactor": 0.241944
+      "discountFactor": 0.24194
     },
     {
       "term": 26.5,
       "date": "2053-06-09",
       "zeroCc": 0.05437,
       "zeroBey": 0.05512,
-      "discountFactor": 0.23648
+      "discountFactor": 0.236477
     },
     {
       "term": 27,
@@ -2788,42 +2712,42 @@
       "date": "2054-06-09",
       "zeroCc": 0.05399,
       "zeroBey": 0.05472,
-      "discountFactor": 0.226363
+      "discountFactor": 0.226364
     },
     {
       "term": 28,
       "date": "2054-12-09",
-      "zeroCc": 0.05377,
+      "zeroCc": 0.05376,
       "zeroBey": 0.05449,
-      "discountFactor": 0.221694
+      "discountFactor": 0.221697
     },
     {
       "term": 28.5,
       "date": "2055-06-09",
       "zeroCc": 0.05353,
       "zeroBey": 0.05425,
-      "discountFactor": 0.217304
+      "discountFactor": 0.21731
     },
     {
       "term": 29,
       "date": "2055-12-09",
       "zeroCc": 0.05327,
       "zeroBey": 0.05398,
-      "discountFactor": 0.213138
+      "discountFactor": 0.213146
     },
     {
       "term": 29.5,
       "date": "2056-06-09",
       "zeroCc": 0.05299,
       "zeroBey": 0.0537,
-      "discountFactor": 0.209211
+      "discountFactor": 0.209222
     },
     {
       "term": 30,
       "date": "2056-12-09",
       "zeroCc": 0.0527,
       "zeroBey": 0.0534,
-      "discountFactor": 0.205514
+      "discountFactor": 0.205528
     }
   ]
 }

@@ -2,7 +2,7 @@
   "asOfDate": "2026-12-09",
   "basis": "FedInvest-ask-settle",
   "settleDate": "2026-12-09",
-  "forwardDate": "2027-01-01",
+  "forwardDate": "2027-02-01",
   "priceSide": "ask",
   "method": "Svensson",
   "params": [
@@ -16,62 +16,6 @@
   "objective": 1.0652775816288722,
   "bondsUsed": 350,
   "excluded": [
-    {
-      "cusip": "912797WN3",
-      "maturity": "2027-01-05",
-      "coupon": 0,
-      "ytm": 0.04154,
-      "deviationBp": -24.5
-    },
-    {
-      "cusip": "912797VS3",
-      "maturity": "2027-01-07",
-      "coupon": 0,
-      "ytm": 0.04181,
-      "deviationBp": -22
-    },
-    {
-      "cusip": "912797WP8",
-      "maturity": "2027-01-12",
-      "coupon": 0,
-      "ytm": 0.04168,
-      "deviationBp": -23.9
-    },
-    {
-      "cusip": "912797VT1",
-      "maturity": "2027-01-14",
-      "coupon": 0,
-      "ytm": 0.04189,
-      "deviationBp": -22
-    },
-    {
-      "cusip": "912797WQ6",
-      "maturity": "2027-01-19",
-      "coupon": 0,
-      "ytm": 0.04192,
-      "deviationBp": -22.3
-    },
-    {
-      "cusip": "912797TM9",
-      "maturity": "2027-01-21",
-      "coupon": 0,
-      "ytm": 0.04203,
-      "deviationBp": -21.4
-    },
-    {
-      "cusip": "912797WR4",
-      "maturity": "2027-01-26",
-      "coupon": 0,
-      "ytm": 0.04205,
-      "deviationBp": -21.8
-    },
-    {
-      "cusip": "912797VU8",
-      "maturity": "2027-01-28",
-      "coupon": 0,
-      "ytm": 0.04196,
-      "deviationBp": -22.9
-    },
     {
       "cusip": "912797WS2",
       "maturity": "2027-02-02",
