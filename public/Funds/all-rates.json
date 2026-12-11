@@ -161,13 +161,13 @@
     "timestamp": "2026-12-11T02:31:32.793Z"
   },
   {
-    "accountType": "VG NY Tax-Exempt Bond ETF",
-    "asOfDate": "2026-12-09",
-    "nav": 99,
-    "thirtyDayYield": 0.0399,
-    "source": "Vanguard.com ETF",
     "ticker": "MUNY",
-    "timestamp": "2026-12-11T11:14:46.168Z"
+    "accountType": "Vanguard New York Tax-Exempt Bond ETF",
+    "nav": 98.96,
+    "thirtyDayYield": 0.0399,
+    "asOfDate": "2026-12-09",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-11T18:45:07.913Z"
   },
   {
     "asOfDate": "2026-12-10",
@@ -234,31 +234,31 @@
     "timestamp": "2026-12-11T17:40:07.347Z"
   },
   {
-    "accountType": "0-3 Month T-Bill ETF",
-    "asOfDate": "2026-12-09",
-    "nav": 75.61,
-    "thirtyDayYield": 0.0399,
-    "source": "Vanguard.com ETF",
     "ticker": "VBIL",
-    "timestamp": "2026-12-11T11:14:46.168Z"
+    "accountType": "Vanguard 0-3 Month Treasury Bill ETF",
+    "nav": 75.6,
+    "thirtyDayYield": 0.0399,
+    "asOfDate": "2026-12-09",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-11T18:45:07.913Z"
   },
   {
-    "accountType": "ESG U.S. Corp Bond ETF",
-    "asOfDate": "2026-12-09",
-    "nav": 60.05,
-    "thirtyDayYield": 0.0583,
-    "source": "Vanguard.com ETF",
     "ticker": "VCEB",
-    "timestamp": "2026-12-11T11:14:46.168Z"
+    "accountType": "Vanguard ESG U.S. Corporate Bond ETF",
+    "nav": 60.1,
+    "thirtyDayYield": 0.0583,
+    "asOfDate": "2026-12-09",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-11T18:45:07.913Z"
   },
   {
-    "accountType": "Inter-Term Corp Bond ETF",
-    "asOfDate": "2026-12-09",
+    "ticker": "VCIT",
+    "accountType": "Vanguard Intermediate-Term Corporate Bond ETF",
     "nav": 79.22,
     "thirtyDayYield": 0.0598,
-    "source": "Vanguard.com ETF",
-    "ticker": "VCIT",
-    "timestamp": "2026-12-11T11:14:46.168Z"
+    "asOfDate": "2026-12-09",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-11T18:45:07.913Z"
   },
   {
     "accountType": "Long-Term Corp Bond ETF",
@@ -478,16 +478,17 @@
   },
   {
     "ticker": "XHLF",
+    "accountType": "BondBloxx Bloomberg Six Month Target Duration US Treasury ETF",
     "thirtyDayYield": 0.0413,
     "asOfDate": "2026-11-30",
     "source": "bloxx",
-    "timestamp": "2026-12-11T10:11:22.729Z"
+    "timestamp": "2026-12-11T18:47:39.368Z"
   },
   {
     "ticker": "XONE",
     "thirtyDayYield": 0.0453,
     "asOfDate": "2026-11-30",
     "source": "bloxx",
-    "timestamp": "2026-12-11T10:11:22.729Z"
+    "timestamp": "2026-12-11T18:47:39.368Z"
   }
 ]
