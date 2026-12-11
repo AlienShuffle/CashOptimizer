@@ -2454,13 +2454,25 @@
   {
     "ticker": "BNDX",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-10T12:17:12.149Z",
+    "timestamp": "2026-12-10T21:59:59.811Z",
     "accountType": "Vanguard Total International Bond ETF",
     "thirtyDayYield": 0.0376,
     "asOfDate": "2026-12-08",
     "nav": 47.83,
     "distributionYield": 0.0291,
     "yieldToMaturity": 0.0536,
+    "yieldToWorst": 0.0535
+  },
+  {
+    "ticker": "BNDX",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-11T08:03:47.966Z",
+    "accountType": "Vanguard Total International Bond ETF",
+    "thirtyDayYield": 0.0376,
+    "asOfDate": "2026-12-09",
+    "nav": 47.88,
+    "distributionYield": 0.0291,
+    "yieldToMaturity": 0.0537,
     "yieldToWorst": 0.0535
   }
 ]
