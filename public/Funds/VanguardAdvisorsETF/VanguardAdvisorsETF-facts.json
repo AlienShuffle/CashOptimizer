@@ -1,47 +1,46 @@
 [
   {
-    "ticker": "VTC",
+    "ticker": "VTIP",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-11T03:41:07.833Z",
-    "accountType": "Vanguard Total Corporate Bond ETF",
-    "thirtyDayYield": 0.0586,
-    "asOfDate": "2026-11-30",
-    "nav": 73.65,
-    "distributionYield": 0.0511,
-    "yieldToMaturity": 0.0596,
-    "yieldToWorst": 0.0595
+    "timestamp": "2026-12-11T05:52:55.017Z",
+    "accountType": "Vanguard Short-Term Inflation-Protected Securities ETF",
+    "thirtyDayYield": 0.0274,
+    "asOfDate": "2026-12-03",
+    "nav": 48.72,
+    "yieldToMaturity": 0.02
   },
   {
-    "ticker": "VSDM",
+    "ticker": "VTP",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-11T03:40:59.635Z",
-    "accountType": "Vanguard Short Duration Tax-Exempt Bond ETF",
-    "thirtyDayYield": 0.0368,
-    "asOfDate": "2026-12-08",
-    "nav": 75.18,
-    "distributionYield": 0.029,
-    "yieldToWorst": 0.0388
+    "timestamp": "2026-12-11T05:53:03.405Z",
+    "accountType": "Vanguard Total Inflation-Protected Securities ETF",
+    "thirtyDayYield": 0.0273,
+    "asOfDate": "2026-12-03",
+    "nav": 73.41,
+    "yieldToMaturity": 0.02
   },
   {
-    "ticker": "VTEB",
+    "ticker": "VUSB",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-11T03:41:15.295Z",
-    "accountType": "Vanguard Tax-Exempt Bond ETF",
-    "thirtyDayYield": 0.0406,
+    "timestamp": "2026-12-11T05:53:10.971Z",
+    "accountType": "Vanguard Ultra-Short Bond ETF",
+    "thirtyDayYield": 0.0492,
     "asOfDate": "2026-12-08",
-    "nav": 48.12,
-    "distributionYield": 0.0342,
-    "yieldToWorst": 0.042
+    "nav": 49.4,
+    "distributionYield": 0.0421,
+    "yieldToMaturity": 0.0532,
+    "yieldToWorst": 0.0529
   },
   {
-    "ticker": "VTEC",
+    "ticker": "VWOB",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-11T03:41:22.256Z",
-    "accountType": "Vanguard California Tax-Exempt Bond ETF",
-    "thirtyDayYield": 0.038,
+    "timestamp": "2026-12-11T05:53:17.355Z",
+    "accountType": "Vanguard Emerging Markets Government Bond ETF",
+    "thirtyDayYield": 0.0689,
     "asOfDate": "2026-12-08",
-    "nav": 95.99,
-    "distributionYield": 0.0309,
-    "yieldToWorst": 0.0392
+    "nav": 62.74,
+    "distributionYield": 0.0587,
+    "yieldToMaturity": 0.0716,
+    "yieldToWorst": 0.0716
   }
 ]
