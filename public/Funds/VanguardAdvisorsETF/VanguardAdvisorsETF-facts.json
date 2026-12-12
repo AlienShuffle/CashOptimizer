@@ -1,47 +1,46 @@
 [
   {
-    "ticker": "VTEI",
+    "ticker": "VTIP",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-12T19:33:41.091Z",
-    "accountType": "Vanguard Intermediate-Term Tax-Exempt Bond ETF",
-    "thirtyDayYield": 0.0366,
+    "timestamp": "2026-12-12T20:39:25.101Z",
+    "accountType": "Vanguard Short-Term Inflation-Protected Securities ETF",
+    "thirtyDayYield": 0.0289,
     "asOfDate": "2026-12-10",
-    "nav": 97.36,
-    "distributionYield": 0.0287,
-    "yieldToWorst": 0.0387
+    "nav": 48.68,
+    "yieldToMaturity": 0.02
   },
   {
-    "ticker": "VTEL",
+    "ticker": "VTP",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-12T19:33:48.712Z",
-    "accountType": "Vanguard Long-Term Tax-Exempt Bond ETF",
-    "thirtyDayYield": 0.0458,
+    "timestamp": "2026-12-12T20:39:33.244Z",
+    "accountType": "Vanguard Total Inflation-Protected Securities ETF",
+    "thirtyDayYield": 0.0279,
     "asOfDate": "2026-12-10",
-    "nav": 97.72,
-    "distributionYield": 0.0389,
-    "yieldToWorst": 0.0483
+    "nav": 73.36,
+    "yieldToMaturity": 0.02
   },
   {
-    "ticker": "VTES",
+    "ticker": "VUSB",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-12T19:33:56.171Z",
-    "accountType": "Vanguard Short-Term Tax-Exempt Bond ETF",
-    "thirtyDayYield": 0.0314,
+    "timestamp": "2026-12-12T20:39:40.255Z",
+    "accountType": "Vanguard Ultra-Short Bond ETF",
+    "thirtyDayYield": 0.0494,
     "asOfDate": "2026-12-10",
-    "nav": 99.69,
-    "distributionYield": 0.0266,
-    "yieldToWorst": 0.0326
+    "nav": 49.4,
+    "distributionYield": 0.0421,
+    "yieldToMaturity": 0.0531,
+    "yieldToWorst": 0.0528
   },
   {
-    "ticker": "VTG",
+    "ticker": "VWOB",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-12T19:34:03.377Z",
-    "accountType": "Vanguard Total Treasury ETF",
-    "thirtyDayYield": 0.0495,
+    "timestamp": "2026-12-12T20:39:46.718Z",
+    "accountType": "Vanguard Emerging Markets Government Bond ETF",
+    "thirtyDayYield": 0.0688,
     "asOfDate": "2026-12-10",
-    "nav": 73.46,
-    "distributionYield": 0.0412,
-    "yieldToMaturity": 0.049,
-    "yieldToWorst": 0.049
+    "nav": 62.64,
+    "distributionYield": 0.0587,
+    "yieldToMaturity": 0.0716,
+    "yieldToWorst": 0.0716
   }
 ]
