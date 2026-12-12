@@ -1,47 +1,49 @@
 [
   {
-    "ticker": "VTEI",
+    "ticker": "BIV",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-12T00:10:35.721Z",
-    "accountType": "Vanguard Intermediate-Term Tax-Exempt Bond ETF",
-    "thirtyDayYield": 0.0365,
+    "timestamp": "2026-12-12T02:19:46.684Z",
+    "accountType": "Vanguard Intermediate-Term Bond ETF",
+    "thirtyDayYield": 0.0541,
     "asOfDate": "2026-12-09",
-    "nav": 97.36,
-    "distributionYield": 0.0287,
-    "yieldToWorst": 0.0386
+    "nav": 74.11,
+    "distributionYield": 0.0453,
+    "yieldToMaturity": 0.0533,
+    "yieldToWorst": 0.0532
   },
   {
-    "ticker": "VTEL",
+    "ticker": "BLV",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-12T00:10:43.192Z",
-    "accountType": "Vanguard Long-Term Tax-Exempt Bond ETF",
-    "thirtyDayYield": 0.0456,
+    "timestamp": "2026-12-12T02:19:55.622Z",
+    "accountType": "Vanguard Long-Term Bond ETF",
+    "thirtyDayYield": 0.0591,
     "asOfDate": "2026-12-09",
-    "nav": 97.72,
-    "distributionYield": 0.0389,
-    "yieldToWorst": 0.0481
+    "nav": 65.02,
+    "distributionYield": 0.0496,
+    "yieldToMaturity": 0.0583,
+    "yieldToWorst": 0.0583
   },
   {
-    "ticker": "VTES",
+    "ticker": "BND",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-12T00:10:50.783Z",
-    "accountType": "Vanguard Short-Term Tax-Exempt Bond ETF",
-    "thirtyDayYield": 0.0313,
+    "timestamp": "2026-12-12T02:20:04.261Z",
+    "accountType": "Vanguard Total Bond Market ETF",
+    "thirtyDayYield": 0.051,
     "asOfDate": "2026-12-09",
-    "nav": 99.69,
-    "distributionYield": 0.0266,
-    "yieldToWorst": 0.0324
+    "nav": 71.31,
+    "distributionYield": 0.0414,
+    "yieldToMaturity": 0.0536,
+    "yieldToWorst": 0.0535
   },
   {
-    "ticker": "VTG",
+    "ticker": "BNDP",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-12T00:10:57.879Z",
-    "accountType": "Vanguard Total Treasury ETF",
-    "thirtyDayYield": 0.0496,
+    "timestamp": "2026-12-12T02:20:10.990Z",
+    "accountType": "Vanguard Core-Plus Bond Index ETF",
+    "thirtyDayYield": 0.054,
     "asOfDate": "2026-12-09",
-    "nav": 73.46,
-    "distributionYield": 0.0412,
-    "yieldToMaturity": 0.0493,
-    "yieldToWorst": 0.0493
+    "nav": 71.81,
+    "yieldToMaturity": 0.0561,
+    "yieldToWorst": 0.056
   }
 ]
