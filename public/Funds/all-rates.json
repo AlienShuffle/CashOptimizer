@@ -297,40 +297,40 @@
     "timestamp": "2026-12-15T16:46:34.174Z"
   },
   {
-    "accountType": "IT Treasury ETF",
-    "asOfDate": "2026-12-11",
-    "nav": 57.75,
-    "thirtyDayYield": 0.0488,
-    "source": "Vanguard.com ETF",
     "ticker": "VGIT",
-    "timestamp": "2026-12-15T11:23:47.065Z"
-  },
-  {
-    "accountType": "LT Treasury ETF",
-    "asOfDate": "2026-12-11",
-    "nav": 52.8,
-    "thirtyDayYield": 0.0537,
-    "source": "Vanguard.com ETF",
-    "ticker": "VGLT",
-    "timestamp": "2026-12-15T11:23:47.065Z"
-  },
-  {
-    "accountType": "Multi-Sector Bond ETF",
-    "asOfDate": "2026-12-11",
-    "nav": 49.29,
-    "thirtyDayYield": 0.0632,
-    "source": "Vanguard.com ETF",
-    "ticker": "VGMS",
-    "timestamp": "2026-12-15T11:23:47.065Z"
-  },
-  {
-    "accountType": "ST Treasury ETF",
-    "asOfDate": "2026-12-11",
+    "accountType": "Vanguard Intermediate-Term Treasury ETF",
     "nav": 57.74,
-    "thirtyDayYield": 0.0479,
-    "source": "Vanguard.com ETF",
+    "thirtyDayYield": 0.0488,
+    "asOfDate": "2026-12-11",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-15T17:56:15.318Z"
+  },
+  {
+    "ticker": "VGLT",
+    "accountType": "Vanguard Long-Term Treasury ETF",
+    "nav": 52.77,
+    "thirtyDayYield": 0.0537,
+    "asOfDate": "2026-12-11",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-15T17:56:15.318Z"
+  },
+  {
+    "ticker": "VGMS",
+    "accountType": "Vanguard Multi-Sector Income Bond ETF",
+    "nav": 49.31,
+    "thirtyDayYield": 0.0632,
+    "asOfDate": "2026-12-11",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-15T17:56:15.318Z"
+  },
+  {
     "ticker": "VGSH",
-    "timestamp": "2026-12-15T11:23:47.065Z"
+    "accountType": "Vanguard Short-Term Treasury ETF",
+    "nav": 57.73,
+    "thirtyDayYield": 0.0479,
+    "asOfDate": "2026-12-11",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-15T17:56:15.318Z"
   },
   {
     "accountType": "Ultra-Short Treasury ETF",
