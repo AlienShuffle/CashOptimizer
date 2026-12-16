@@ -213,7 +213,7 @@
   {
     "ticker": "MUNY",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-16T11:14:45.551Z",
+    "timestamp": "2026-12-16T20:53:11.019Z",
     "accountType": "Vanguard New York Tax-Exempt Bond ETF",
     "thirtyDayYield": 0.0404,
     "asOfDate": "2026-12-14",
@@ -313,17 +313,19 @@
   {
     "ticker": "VBIL",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-16T11:14:53.252Z",
+    "timestamp": "2026-12-16T20:53:17.758Z",
     "accountType": "Vanguard 0-3 Month Treasury Bill ETF",
     "thirtyDayYield": 0.04,
     "asOfDate": "2026-12-14",
     "nav": 75.65,
-    "distributionYield": 0.0361
+    "distributionYield": 0.0361,
+    "yieldToMaturity": 0.042,
+    "yieldToWorst": 0.042
   },
   {
     "ticker": "VCEB",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-16T11:14:58.544Z",
+    "timestamp": "2026-12-16T20:53:23.616Z",
     "accountType": "Vanguard ESG U.S. Corporate Bond ETF",
     "thirtyDayYield": 0.0582,
     "asOfDate": "2026-12-14",
@@ -335,7 +337,7 @@
   {
     "ticker": "VCIT",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-16T11:15:04.925Z",
+    "timestamp": "2026-12-16T20:53:29.089Z",
     "accountType": "Vanguard Intermediate-Term Corporate Bond ETF",
     "thirtyDayYield": 0.0595,
     "asOfDate": "2026-12-14",
