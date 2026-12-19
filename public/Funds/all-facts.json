@@ -349,7 +349,7 @@
   {
     "ticker": "VCLT",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-19T08:02:35.306Z",
+    "timestamp": "2026-12-19T17:40:49.702Z",
     "accountType": "Vanguard Long-Term Corporate Bond ETF",
     "thirtyDayYield": 0.0646,
     "asOfDate": "2026-12-17",
@@ -361,7 +361,7 @@
   {
     "ticker": "VCRB",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-19T08:02:42.819Z",
+    "timestamp": "2026-12-19T17:40:57.524Z",
     "accountType": "Vanguard Core Bond ETF",
     "thirtyDayYield": 0.0526,
     "asOfDate": "2026-12-17",
@@ -373,7 +373,7 @@
   {
     "ticker": "VCRM",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-19T08:02:49.570Z",
+    "timestamp": "2026-12-19T17:41:04.125Z",
     "accountType": "Vanguard Core Tax-Exempt Bond ETF",
     "thirtyDayYield": 0.0446,
     "asOfDate": "2026-12-17",
@@ -384,12 +384,14 @@
   {
     "ticker": "VCSH",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-19T08:02:56.753Z",
+    "timestamp": "2026-12-19T17:41:10.657Z",
     "accountType": "Vanguard Short-Term Corporate Bond ETF",
     "thirtyDayYield": 0.0548,
     "asOfDate": "2026-12-17",
     "nav": 77.08,
-    "distributionYield": 0.0449
+    "distributionYield": 0.0449,
+    "yieldToMaturity": 0.0563,
+    "yieldToWorst": 0.0561
   },
   {
     "ticker": "VGIT",
