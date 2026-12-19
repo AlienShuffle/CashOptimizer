@@ -2515,7 +2515,7 @@
   {
     "ticker": "VCLT",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-18T12:39:03.686Z",
+    "timestamp": "2026-12-18T22:17:03.075Z",
     "accountType": "Vanguard Long-Term Corporate Bond ETF",
     "thirtyDayYield": 0.0641,
     "asOfDate": "2026-12-16",
@@ -2523,5 +2523,17 @@
     "distributionYield": 0.06,
     "yieldToMaturity": 0.0641,
     "yieldToWorst": 0.0641
+  },
+  {
+    "ticker": "VCLT",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-19T08:02:35.306Z",
+    "accountType": "Vanguard Long-Term Corporate Bond ETF",
+    "thirtyDayYield": 0.0646,
+    "asOfDate": "2026-12-17",
+    "nav": 69.52,
+    "distributionYield": 0.06,
+    "yieldToMaturity": 0.0645,
+    "yieldToWorst": 0.0645
   }
 ]
