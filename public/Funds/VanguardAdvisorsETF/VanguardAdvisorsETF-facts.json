@@ -1,47 +1,49 @@
 [
   {
-    "ticker": "BIV",
+    "ticker": "BNDW",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-20T09:32:04.310Z",
-    "accountType": "Vanguard Intermediate-Term Bond ETF",
-    "thirtyDayYield": 0.0536,
-    "asOfDate": "2026-12-17",
-    "nav": 73.59,
-    "distributionYield": 0.0453,
-    "yieldToMaturity": 0.0537,
-    "yieldToWorst": 0.0536
+    "timestamp": "2026-12-20T10:35:10.117Z",
+    "accountType": "Vanguard Total World Bond ETF",
+    "thirtyDayYield": 0.0441,
+    "asOfDate": "2026-11-30",
+    "nav": 66.38,
+    "distributionYield": 0.0355,
+    "yieldToMaturity": 0.0533,
+    "yieldToWorst": 0.0532
   },
   {
-    "ticker": "BLV",
+    "ticker": "BNDX",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-20T09:32:12.641Z",
-    "accountType": "Vanguard Long-Term Bond ETF",
-    "thirtyDayYield": 0.0585,
+    "timestamp": "2026-12-20T10:35:17.925Z",
+    "accountType": "Vanguard Total International Bond ETF",
+    "thirtyDayYield": 0.0366,
     "asOfDate": "2026-12-17",
-    "nav": 64.18,
-    "distributionYield": 0.0496,
-    "yieldToMaturity": 0.0588,
-    "yieldToWorst": 0.0588
+    "nav": 47.02,
+    "distributionYield": 0.0291,
+    "yieldToMaturity": 0.0526,
+    "yieldToWorst": 0.0525
   },
   {
-    "ticker": "BND",
+    "ticker": "BSV",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-20T09:32:20.168Z",
-    "accountType": "Vanguard Total Bond Market ETF",
-    "thirtyDayYield": 0.0505,
+    "timestamp": "2026-12-20T10:35:25.165Z",
+    "accountType": "Vanguard Short-Term Bond ETF",
+    "thirtyDayYield": 0.0495,
     "asOfDate": "2026-12-17",
-    "nav": 70.82,
-    "distributionYield": 0.0414
+    "nav": 76.35,
+    "distributionYield": 0.0409,
+    "yieldToMaturity": 0.0503,
+    "yieldToWorst": 0.0502
   },
   {
-    "ticker": "BNDP",
+    "ticker": "EDV",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-20T09:32:24.810Z",
-    "accountType": "Vanguard Core-Plus Bond Index ETF",
-    "thirtyDayYield": 0.0536,
+    "timestamp": "2026-12-20T10:35:32.358Z",
+    "accountType": "Vanguard Extended Duration Treasury ETF",
+    "thirtyDayYield": 0.0554,
     "asOfDate": "2026-12-17",
-    "nav": 71.32,
-    "yieldToMaturity": 0.0565,
-    "yieldToWorst": 0.0564
+    "nav": 57.63,
+    "yieldToMaturity": 0.0555,
+    "yieldToWorst": 0.0555
   }
 ]
