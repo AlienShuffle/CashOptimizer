@@ -1,44 +1,46 @@
 [
   {
-    "ticker": "VTC",
+    "ticker": "VTEI",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-20T15:51:19.503Z",
-    "accountType": "Vanguard Total Corporate Bond ETF",
-    "thirtyDayYield": 0.0586,
-    "asOfDate": "2026-11-30",
-    "nav": 73.17,
-    "distributionYield": 0.0511
+    "timestamp": "2026-12-20T16:54:26.077Z",
+    "accountType": "Vanguard Intermediate-Term Tax-Exempt Bond ETF",
+    "thirtyDayYield": 0.0372,
+    "asOfDate": "2026-12-17",
+    "nav": 96.83,
+    "distributionYield": 0.0287,
+    "yieldToWorst": 0.0394
   },
   {
-    "ticker": "VSDM",
+    "ticker": "VTEL",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-20T15:51:11.951Z",
-    "accountType": "Vanguard Short Duration Tax-Exempt Bond ETF",
-    "thirtyDayYield": 0.0376,
+    "timestamp": "2026-12-20T16:54:34.191Z",
+    "accountType": "Vanguard Long-Term Tax-Exempt Bond ETF",
+    "thirtyDayYield": 0.0463,
     "asOfDate": "2026-12-17",
-    "nav": 74.84,
-    "distributionYield": 0.029,
-    "yieldToWorst": 0.0403
+    "nav": 96.98,
+    "distributionYield": 0.0389,
+    "yieldToWorst": 0.049
   },
   {
-    "ticker": "VTEB",
+    "ticker": "VTES",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-20T15:51:24.587Z",
-    "accountType": "Vanguard Tax-Exempt Bond ETF",
-    "thirtyDayYield": 0.0414,
+    "timestamp": "2026-12-20T16:54:41.049Z",
+    "accountType": "Vanguard Short-Term Tax-Exempt Bond ETF",
+    "thirtyDayYield": 0.0319,
     "asOfDate": "2026-12-17",
-    "nav": 47.81,
-    "distributionYield": 0.0342,
-    "yieldToWorst": 0.0433
+    "nav": 99.65,
+    "distributionYield": 0.0266
   },
   {
-    "ticker": "VTEC",
+    "ticker": "VTG",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-20T15:51:31.249Z",
-    "accountType": "Vanguard California Tax-Exempt Bond ETF",
-    "thirtyDayYield": 0.0387,
+    "timestamp": "2026-12-20T16:54:45.578Z",
+    "accountType": "Vanguard Total Treasury ETF",
+    "thirtyDayYield": 0.0491,
     "asOfDate": "2026-12-17",
-    "nav": 95.66,
-    "distributionYield": 0.0309
+    "nav": 72.92,
+    "distributionYield": 0.0412,
+    "yieldToMaturity": 0.0496,
+    "yieldToWorst": 0.0496
   }
 ]
