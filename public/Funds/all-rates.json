@@ -227,11 +227,11 @@
   },
   {
     "ticker": "USFR",
-    "asOfDate": "2026-12-18",
+    "asOfDate": "2026-12-21",
     "accountType": "USFRWisdomTree Floating Rate Treasury Fund",
     "thirtyDayYield": 0.0415,
     "source": "Wisdomtree yields",
-    "timestamp": "2026-12-21T13:42:38.006Z"
+    "timestamp": "2026-12-22T05:50:45.932Z"
   },
   {
     "accountType": "0-3 Month T-Bill ETF",
@@ -333,40 +333,40 @@
     "timestamp": "2026-12-22T04:47:52.167Z"
   },
   {
-    "accountType": "Ultra-Short Treasury ETF",
-    "asOfDate": "2026-12-17",
-    "nav": 75.34,
-    "thirtyDayYield": 0.0416,
-    "source": "Vanguard.com ETF",
     "ticker": "VGUS",
-    "timestamp": "2026-12-22T02:40:35.252Z"
+    "accountType": "Vanguard Ultra-Short Treasury ETF",
+    "nav": 75.33,
+    "thirtyDayYield": 0.0416,
+    "asOfDate": "2026-12-17",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-22T05:51:14.382Z"
   },
   {
-    "accountType": "Mortgage-Backed Sec ETF",
-    "asOfDate": "2026-12-17",
-    "nav": 44.93,
-    "thirtyDayYield": 0.0446,
-    "source": "Vanguard.com ETF",
     "ticker": "VMBS",
-    "timestamp": "2026-12-22T02:40:35.252Z"
+    "accountType": "Vanguard Mortgage-Backed Securities ETF",
+    "nav": 44.94,
+    "thirtyDayYield": 0.0446,
+    "asOfDate": "2026-12-17",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-22T05:51:14.382Z"
   },
   {
-    "accountType": "Core-Plus Bond ETF",
-    "asOfDate": "2026-12-17",
-    "nav": 74.28,
-    "thirtyDayYield": 0.0534,
-    "source": "Vanguard.com ETF",
     "ticker": "VPLS",
-    "timestamp": "2026-12-22T02:40:35.252Z"
+    "accountType": "Vanguard Core-Plus Bond ETF",
+    "nav": 74.14,
+    "thirtyDayYield": 0.0534,
+    "asOfDate": "2026-12-17",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-22T05:51:14.382Z"
   },
   {
-    "accountType": "Short Duration Bond ETF",
-    "asOfDate": "2026-12-17",
-    "nav": 74.31,
-    "thirtyDayYield": 0.0541,
-    "source": "Vanguard.com ETF",
     "ticker": "VSDB",
-    "timestamp": "2026-12-22T02:40:35.252Z"
+    "accountType": "Vanguard Short Duration Bond ETF",
+    "nav": 74.22,
+    "thirtyDayYield": 0.0541,
+    "asOfDate": "2026-12-17",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-22T05:51:14.382Z"
   },
   {
     "accountType": "Short Dura Tax-Ex Bnd ETF",
