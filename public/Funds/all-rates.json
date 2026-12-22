@@ -9,7 +9,7 @@
     "baseUrl": "https://blackrock.com/us/individual/products/239458/",
     "distroUrl": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ONE&targetSite=one&locale=en_US&portfolioId=239458&component=fundDownload&userType=individual",
     "ticker": "AGG",
-    "timestamp": "2026-12-22T01:31:09.949Z"
+    "timestamp": "2026-12-22T20:53:07.146Z"
   },
   {
     "ticker": "BIL",
@@ -56,22 +56,22 @@
     "timestamp": "2026-12-22T19:52:10.954Z"
   },
   {
-    "accountType": "Total World Bond ETF",
-    "asOfDate": "2026-11-30",
-    "nav": 66.25,
-    "thirtyDayYield": 0.0441,
-    "source": "Vanguard.com ETF",
     "ticker": "BNDW",
-    "timestamp": "2026-12-22T11:16:10.451Z"
+    "accountType": "Vanguard Total World Bond ETF",
+    "nav": 66.24,
+    "thirtyDayYield": 0.0441,
+    "asOfDate": "2026-11-30",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-22T20:55:30.809Z"
   },
   {
-    "accountType": "Tot Intl Bond ETF",
-    "asOfDate": "2026-12-18",
-    "nav": 47.02,
-    "thirtyDayYield": 0.0376,
-    "source": "Vanguard.com ETF",
     "ticker": "BNDX",
-    "timestamp": "2026-12-22T11:16:10.451Z"
+    "accountType": "Vanguard Total International Bond ETF",
+    "nav": 46.96,
+    "thirtyDayYield": 0.0376,
+    "asOfDate": "2026-12-18",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-22T20:55:30.809Z"
   },
   {
     "ticker": "BOXX",
@@ -83,58 +83,58 @@
     "timestamp": "2026-12-22T09:04:35.102Z"
   },
   {
-    "accountType": "Short-Term Bond ETF",
-    "asOfDate": "2026-12-18",
-    "nav": 76.32,
-    "thirtyDayYield": 0.0498,
-    "source": "Vanguard.com ETF",
     "ticker": "BSV",
-    "timestamp": "2026-12-22T11:16:10.451Z"
+    "accountType": "Vanguard Short-Term Bond ETF",
+    "nav": 76.3,
+    "thirtyDayYield": 0.0498,
+    "asOfDate": "2026-12-18",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-22T20:55:30.809Z"
   },
   {
-    "accountType": "Ext Duration Treasury ETF",
-    "asOfDate": "2026-12-18",
-    "nav": 57.4,
-    "thirtyDayYield": 0.0573,
-    "source": "Vanguard.com ETF",
     "ticker": "EDV",
-    "timestamp": "2026-12-22T11:16:10.451Z"
+    "accountType": "Vanguard Extended Duration Treasury ETF",
+    "nav": 57.16,
+    "thirtyDayYield": 0.0573,
+    "asOfDate": "2026-12-18",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-22T20:55:30.809Z"
   },
   {
     "asOfDate": "2026-12-21",
     "nav": 22.046999,
-    "thirtyDayYield": 0.04923,
-    "twelveMonTrlYield": 0.04198,
+    "thirtyDayYield": 0.04939,
+    "twelveMonTrlYield": 0.0388,
     "source": "BlackRock",
     "blackRockId": 239468,
     "baseUrl": "https://blackrock.com/us/individual/products/239468/",
     "distroUrl": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ONE&targetSite=one&locale=en_US&portfolioId=239468&component=fundDownload&userType=individual",
     "ticker": "GOVT",
-    "timestamp": "2026-12-22T01:31:09.949Z"
+    "timestamp": "2026-12-22T20:53:07.146Z"
   },
   {
     "asOfDate": "2026-12-21",
     "nav": 90.690152,
-    "thirtyDayYield": 0.04828,
-    "twelveMonTrlYield": 0.04481,
+    "thirtyDayYield": 0.04838,
+    "twelveMonTrlYield": 0.04146,
     "source": "BlackRock",
     "blackRockId": 239456,
     "baseUrl": "https://blackrock.com/us/individual/products/239456/",
     "distroUrl": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ONE&targetSite=one&locale=en_US&portfolioId=239456&component=fundDownload&userType=individual",
     "ticker": "IEF",
-    "timestamp": "2026-12-22T01:31:09.949Z"
+    "timestamp": "2026-12-22T20:53:07.146Z"
   },
   {
     "asOfDate": "2026-12-21",
     "nav": 44.333981,
-    "thirtyDayYield": 0.05318,
-    "twelveMonTrlYield": 0.04809,
+    "thirtyDayYield": 0.0533,
+    "twelveMonTrlYield": 0.04445,
     "source": "BlackRock",
     "blackRockId": 264615,
     "baseUrl": "https://blackrock.com/us/individual/products/264615/",
     "distroUrl": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ONE&targetSite=one&locale=en_US&portfolioId=264615&component=fundDownload&userType=individual",
     "ticker": "IUSB",
-    "timestamp": "2026-12-22T01:31:09.949Z"
+    "timestamp": "2026-12-22T20:53:07.146Z"
   },
   {
     "asOfDate": "2026-12-21",
@@ -146,19 +146,19 @@
     "baseUrl": "https://blackrock.com/us/individual/products/239465/",
     "distroUrl": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ONE&targetSite=one&locale=en_US&portfolioId=239465&component=fundDownload&userType=individual",
     "ticker": "MBB",
-    "timestamp": "2026-12-22T01:31:09.949Z"
+    "timestamp": "2026-12-22T20:53:07.146Z"
   },
   {
     "asOfDate": "2026-12-21",
     "nav": 101.681136,
-    "thirtyDayYield": 0.03989,
-    "twelveMonTrlYield": 0.03682,
+    "thirtyDayYield": 0.04005,
+    "twelveMonTrlYield": 0.03411,
     "source": "BlackRock",
     "blackRockId": 239766,
     "baseUrl": "https://blackrock.com/us/individual/products/239766/",
     "distroUrl": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ONE&targetSite=one&locale=en_US&portfolioId=239766&component=fundDownload&userType=individual",
     "ticker": "MUB",
-    "timestamp": "2026-12-22T01:31:09.949Z"
+    "timestamp": "2026-12-22T20:53:07.146Z"
   },
   {
     "ticker": "MUNY",
@@ -172,14 +172,14 @@
   {
     "asOfDate": "2026-12-21",
     "nav": 100.294433,
-    "thirtyDayYield": 0.04009,
-    "twelveMonTrlYield": 0.0398,
+    "thirtyDayYield": 0.04017,
+    "twelveMonTrlYield": 0.03657,
     "source": "BlackRock",
     "blackRockId": 314116,
     "baseUrl": "https://blackrock.com/us/individual/products/314116/",
     "distroUrl": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ONE&targetSite=one&locale=en_US&portfolioId=314116&component=fundDownload&userType=individual",
     "ticker": "SGOV",
-    "timestamp": "2026-12-22T01:31:09.949Z"
+    "timestamp": "2026-12-22T20:53:07.146Z"
   },
   {
     "ticker": "SPTI",
@@ -192,38 +192,38 @@
   {
     "asOfDate": "2026-12-21",
     "nav": 99.060988,
-    "thirtyDayYield": 0.07028,
-    "twelveMonTrlYield": 0.05492,
+    "thirtyDayYield": 0.06515,
+    "twelveMonTrlYield": 0.05139,
     "source": "BlackRock",
     "blackRockId": 239450,
     "baseUrl": "https://blackrock.com/us/individual/products/239450/",
     "distroUrl": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ONE&targetSite=one&locale=en_US&portfolioId=239450&component=fundDownload&userType=individual",
     "ticker": "STIP",
-    "timestamp": "2026-12-22T01:31:09.949Z"
+    "timestamp": "2026-12-22T20:53:07.146Z"
   },
   {
     "asOfDate": "2026-12-21",
     "nav": 104.014873,
-    "thirtyDayYield": 0.07243,
-    "twelveMonTrlYield": 0.05162,
+    "thirtyDayYield": 0.06681,
+    "twelveMonTrlYield": 0.04842,
     "source": "BlackRock",
     "blackRockId": 239467,
     "baseUrl": "https://blackrock.com/us/individual/products/239467/",
     "distroUrl": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ONE&targetSite=one&locale=en_US&portfolioId=239467&component=fundDownload&userType=individual",
     "ticker": "TIP",
-    "timestamp": "2026-12-22T01:31:09.949Z"
+    "timestamp": "2026-12-22T20:53:07.146Z"
   },
   {
     "asOfDate": "2026-12-21",
     "nav": 79.954931,
-    "thirtyDayYield": 0.05351,
-    "twelveMonTrlYield": 0.05278,
+    "thirtyDayYield": 0.05366,
+    "twelveMonTrlYield": 0.04874,
     "source": "BlackRock",
     "blackRockId": 239454,
     "baseUrl": "https://blackrock.com/us/individual/products/239454/",
     "distroUrl": "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ONE&targetSite=one&locale=en_US&portfolioId=239454&component=fundDownload&userType=individual",
     "ticker": "TLT",
-    "timestamp": "2026-12-22T01:31:09.949Z"
+    "timestamp": "2026-12-22T20:53:07.146Z"
   },
   {
     "ticker": "USFR",
