@@ -15,9 +15,9 @@
     "ticker": "BIL",
     "nav": 91.58,
     "thirtyDayYield": 0.0399,
-    "asOfDate": "2026-12-18",
+    "asOfDate": "2026-12-21",
     "source": "ssga",
-    "timestamp": "2026-12-22T10:11:01.518Z"
+    "timestamp": "2026-12-22T18:48:43.108Z"
   },
   {
     "accountType": "Inter-Term Bond ETF",
@@ -184,10 +184,10 @@
   {
     "ticker": "SPTI",
     "nav": 27.59,
-    "thirtyDayYield": 0.0485,
-    "asOfDate": "2026-12-18",
+    "thirtyDayYield": 0.0486,
+    "asOfDate": "2026-12-21",
     "source": "ssga",
-    "timestamp": "2026-12-22T10:11:01.518Z"
+    "timestamp": "2026-12-22T18:48:43.108Z"
   },
   {
     "asOfDate": "2026-12-21",
@@ -441,40 +441,40 @@
     "timestamp": "2026-12-22T17:42:58.388Z"
   },
   {
-    "accountType": "STerm InflatPro Sec ETF",
-    "asOfDate": "2026-12-17",
-    "nav": 47.97,
-    "thirtyDayYield": 0.0298,
-    "source": "Vanguard.com ETF",
     "ticker": "VTIP",
-    "timestamp": "2026-12-22T11:16:10.451Z"
-  },
-  {
-    "accountType": "Total InflatPro Sec ETF",
+    "accountType": "Vanguard Short-Term Inflation-Protected Securities ETF",
+    "nav": 47.94,
+    "thirtyDayYield": 0.0298,
     "asOfDate": "2026-12-17",
-    "nav": 72.06,
-    "thirtyDayYield": 0.028,
-    "source": "Vanguard.com ETF",
-    "ticker": "VTP",
-    "timestamp": "2026-12-22T11:16:10.451Z"
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-22T18:47:12.906Z"
   },
   {
-    "accountType": "Ultra-Short Bond ETF",
-    "asOfDate": "2026-12-18",
+    "ticker": "VTP",
+    "accountType": "Vanguard Total Inflation-Protected Securities ETF",
+    "nav": 72,
+    "thirtyDayYield": 0.028,
+    "asOfDate": "2026-12-17",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-22T18:47:12.906Z"
+  },
+  {
+    "ticker": "VUSB",
+    "accountType": "Vanguard Ultra-Short Bond ETF",
     "nav": 49.25,
     "thirtyDayYield": 0.0497,
-    "source": "Vanguard.com ETF",
-    "ticker": "VUSB",
-    "timestamp": "2026-12-22T11:16:10.451Z"
+    "asOfDate": "2026-12-18",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-22T18:47:12.906Z"
   },
   {
-    "accountType": "Em Mkt Gov Bond ETF",
-    "asOfDate": "2026-12-18",
-    "nav": 62.38,
-    "thirtyDayYield": 0.0696,
-    "source": "Vanguard.com ETF",
     "ticker": "VWOB",
-    "timestamp": "2026-12-22T11:16:10.451Z"
+    "accountType": "Vanguard Emerging Markets Government Bond ETF",
+    "nav": 62.33,
+    "thirtyDayYield": 0.0696,
+    "asOfDate": "2026-12-18",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-22T18:47:12.906Z"
   },
   {
     "ticker": "XHLF",
