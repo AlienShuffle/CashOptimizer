@@ -584,7 +584,7 @@
   {
     "ticker": "VTIP",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-24T09:35:52.823Z",
+    "timestamp": "2026-12-24T19:15:06.263Z",
     "accountType": "Vanguard Short-Term Inflation-Protected Securities ETF",
     "thirtyDayYield": 0.0298,
     "asOfDate": "2026-12-17",
@@ -594,7 +594,7 @@
   {
     "ticker": "VTP",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-24T09:36:00.906Z",
+    "timestamp": "2026-12-24T19:15:14.931Z",
     "accountType": "Vanguard Total Inflation-Protected Securities ETF",
     "thirtyDayYield": 0.028,
     "asOfDate": "2026-12-17",
@@ -604,7 +604,7 @@
   {
     "ticker": "VUSB",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-24T09:36:09.862Z",
+    "timestamp": "2026-12-24T19:15:21.882Z",
     "accountType": "Vanguard Ultra-Short Bond ETF",
     "thirtyDayYield": 0.0498,
     "asOfDate": "2026-12-22",
@@ -616,12 +616,14 @@
   {
     "ticker": "VWOB",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-24T09:36:16.710Z",
+    "timestamp": "2026-12-24T19:15:28.456Z",
     "accountType": "Vanguard Emerging Markets Government Bond ETF",
     "thirtyDayYield": 0.0694,
     "asOfDate": "2026-12-22",
     "nav": 62.37,
-    "distributionYield": 0.0587
+    "distributionYield": 0.0587,
+    "yieldToMaturity": 0.072,
+    "yieldToWorst": 0.072
   },
   {
     "ticker": "XHLF",
