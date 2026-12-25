@@ -2604,13 +2604,25 @@
   {
     "ticker": "VCEB",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-24T12:47:45.579Z",
+    "timestamp": "2026-12-24T22:31:00.522Z",
     "accountType": "Vanguard ESG U.S. Corporate Bond ETF",
     "thirtyDayYield": 0.0584,
     "asOfDate": "2026-12-22",
     "nav": 59.66,
     "distributionYield": 0.0493,
     "yieldToMaturity": 0.06,
+    "yieldToWorst": 0.0598
+  },
+  {
+    "ticker": "VCEB",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-25T08:11:54.786Z",
+    "accountType": "Vanguard ESG U.S. Corporate Bond ETF",
+    "thirtyDayYield": 0.0584,
+    "asOfDate": "2026-12-23",
+    "nav": 59.66,
+    "distributionYield": 0.0493,
+    "yieldToMaturity": 0.0601,
     "yieldToWorst": 0.0598
   }
 ]
