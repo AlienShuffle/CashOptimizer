@@ -2383,11 +2383,22 @@
   {
     "ticker": "EDV",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-24T11:44:15.725Z",
+    "timestamp": "2026-12-24T21:25:26.259Z",
     "accountType": "Vanguard Extended Duration Treasury ETF",
     "thirtyDayYield": 0.0576,
     "asOfDate": "2026-12-22",
     "nav": 57.01,
+    "yieldToMaturity": 0.0559,
+    "yieldToWorst": 0.0559
+  },
+  {
+    "ticker": "EDV",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2026-12-25T07:07:03.190Z",
+    "accountType": "Vanguard Extended Duration Treasury ETF",
+    "thirtyDayYield": 0.0577,
+    "asOfDate": "2026-12-23",
+    "nav": 56.74,
     "yieldToMaturity": 0.0559,
     "yieldToWorst": 0.0559
   }
