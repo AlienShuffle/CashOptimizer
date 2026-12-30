@@ -295,16 +295,16 @@
   {
     "ticker": "USFR",
     "source": "Wisdomtree yields",
-    "timestamp": "2026-12-30T02:19:10.997Z",
+    "timestamp": "2026-12-30T15:17:22.590Z",
     "accountType": "USFRWisdomTree Floating Rate Treasury Fund",
     "asOfDate": "2026-12-29",
     "aum": 23552629480,
-    "thirtyDayYield": 0.0419,
-    "yieldToMaturity": 0.0447,
+    "thirtyDayYield": 0.0423,
+    "yieldToMaturity": 0.0448,
     "distributionYield": 0.0417,
-    "weightedAverageCoupon": 0.0447,
+    "weightedAverageCoupon": 0.0449,
     "durationYears": 0.02,
-    "maturityYears": 1.43,
+    "maturityYears": 1.44,
     "expenseRatio": 0.0015
   },
   {
@@ -534,10 +534,10 @@
   {
     "ticker": "VTEI",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-30T05:33:35.424Z",
+    "timestamp": "2026-12-30T15:17:25.826Z",
     "accountType": "Vanguard Intermediate-Term Tax-Exempt Bond ETF",
     "thirtyDayYield": 0.0379,
-    "asOfDate": "2026-12-24",
+    "asOfDate": "2026-12-28",
     "nav": 96.9,
     "distributionYield": 0.0287,
     "yieldToWorst": 0.0405
@@ -545,10 +545,10 @@
   {
     "ticker": "VTEL",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-30T05:33:43.267Z",
+    "timestamp": "2026-12-30T15:17:32.731Z",
     "accountType": "Vanguard Long-Term Tax-Exempt Bond ETF",
     "thirtyDayYield": 0.0472,
-    "asOfDate": "2026-12-24",
+    "asOfDate": "2026-12-28",
     "nav": 96.95,
     "distributionYield": 0.0389,
     "yieldToWorst": 0.0505
@@ -556,10 +556,10 @@
   {
     "ticker": "VTES",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-30T05:33:50.209Z",
+    "timestamp": "2026-12-30T15:17:39.184Z",
     "accountType": "Vanguard Short-Term Tax-Exempt Bond ETF",
     "thirtyDayYield": 0.0325,
-    "asOfDate": "2026-12-24",
+    "asOfDate": "2026-12-28",
     "nav": 99.54,
     "distributionYield": 0.0266,
     "yieldToWorst": 0.034
@@ -567,10 +567,10 @@
   {
     "ticker": "VTG",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-30T05:33:57.543Z",
+    "timestamp": "2026-12-30T15:17:46.286Z",
     "accountType": "Vanguard Total Treasury ETF",
-    "thirtyDayYield": 0.0497,
-    "asOfDate": "2026-12-24",
+    "thirtyDayYield": 0.0499,
+    "asOfDate": "2026-12-28",
     "nav": 72.72,
     "distributionYield": 0.0412,
     "yieldToMaturity": 0.05,
@@ -623,24 +623,24 @@
   {
     "ticker": "XHLF",
     "source": "bloxx",
-    "timestamp": "2026-12-29T13:24:06.011Z",
+    "timestamp": "2026-12-30T15:17:54.371Z",
     "expenseRatio": 0.0003,
     "thirtyDayYield": 0.0413,
     "asOfDate": "2026-11-30",
     "accountType": "BondBloxx Bloomberg Six Month Target Duration US Treasury ETF",
     "durationYears": 0.43,
-    "yieldToWorst": 0.045
+    "yieldToWorst": 0.0449
   },
   {
     "ticker": "XONE",
     "source": "bloxx",
-    "timestamp": "2026-12-29T13:24:11.067Z",
+    "timestamp": "2026-12-30T15:17:59.423Z",
     "expenseRatio": 0.0003,
     "thirtyDayYield": 0.0453,
     "asOfDate": "2026-11-30",
     "accountType": "BondBloxx Bloomberg One Year Target Duration US Treasury ETF",
     "weightedAverageCoupon": 0.0303,
-    "durationYears": 0.92,
-    "yieldToWorst": 0.0477
+    "durationYears": 0.91,
+    "yieldToWorst": 0.0476
   }
 ]
