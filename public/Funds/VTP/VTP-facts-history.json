@@ -1153,11 +1153,21 @@
   {
     "ticker": "VTP",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-31T02:02:56.680Z",
+    "timestamp": "2026-12-31T21:24:41.611Z",
     "accountType": "Vanguard Total Inflation-Protected Securities ETF",
     "thirtyDayYield": 0.0288,
     "asOfDate": "2026-12-24",
     "nav": 71.93,
+    "yieldToMaturity": 0.02
+  },
+  {
+    "ticker": "VTP",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2027-01-01T07:08:43.886Z",
+    "accountType": "Vanguard Total Inflation-Protected Securities ETF",
+    "thirtyDayYield": 0.0291,
+    "asOfDate": "2026-12-31",
+    "nav": 71.55,
     "yieldToMaturity": 0.02
   }
 ]

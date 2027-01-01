@@ -1152,11 +1152,21 @@
   {
     "ticker": "VTIP",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-30T06:40:21.651Z",
+    "timestamp": "2026-12-31T21:24:33.471Z",
     "accountType": "Vanguard Short-Term Inflation-Protected Securities ETF",
     "thirtyDayYield": 0.0312,
     "asOfDate": "2026-12-24",
     "nav": 47.99,
+    "yieldToMaturity": 0.02
+  },
+  {
+    "ticker": "VTIP",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2027-01-01T07:08:37.262Z",
+    "accountType": "Vanguard Short-Term Inflation-Protected Securities ETF",
+    "thirtyDayYield": 0.032,
+    "asOfDate": "2026-12-31",
+    "nav": 47.93,
     "yieldToMaturity": 0.02
   }
 ]

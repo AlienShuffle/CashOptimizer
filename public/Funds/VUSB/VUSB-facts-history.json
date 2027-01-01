@@ -2680,7 +2680,7 @@
   {
     "ticker": "VUSB",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-31T11:44:24.595Z",
+    "timestamp": "2026-12-31T21:24:48.840Z",
     "accountType": "Vanguard Ultra-Short Bond ETF",
     "thirtyDayYield": 0.05,
     "asOfDate": "2026-12-29",
@@ -2688,5 +2688,17 @@
     "distributionYield": 0.0421,
     "yieldToMaturity": 0.0544,
     "yieldToWorst": 0.054
+  },
+  {
+    "ticker": "VUSB",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2027-01-01T07:08:51.395Z",
+    "accountType": "Vanguard Ultra-Short Bond ETF",
+    "thirtyDayYield": 0.05,
+    "asOfDate": "2026-12-30",
+    "nav": 49.28,
+    "distributionYield": 0.0642,
+    "yieldToMaturity": 0.0543,
+    "yieldToWorst": 0.0539
   }
 ]
