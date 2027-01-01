@@ -9,7 +9,7 @@
     "q2Pct": -1,
     "q3Pct": -1,
     "q4Pct": 0.99033,
-    "timestamp": "2026-12-07T17:37:28.866Z",
+    "timestamp": "2027-01-01T06:03:16.006Z",
     "estimateType": "YTD",
     "fiftyPctRule": false,
     "fiftyPctHistory": "incomplete"
@@ -24,8 +24,23 @@
     "q2Pct": 1,
     "q3Pct": 1,
     "q4Pct": -1,
-    "timestamp": "2026-12-07T17:37:28.866Z",
+    "timestamp": "2027-01-01T06:03:16.006Z",
     "estimateType": "YTD",
+    "fiftyPctRule": true,
+    "fiftyPctHistory": "incomplete"
+  },
+  {
+    "ticker": "JMMF",
+    "year": 2027,
+    "months": 11,
+    "usgo": 0.99861,
+    "muni": 0,
+    "q1Pct": 1,
+    "q2Pct": 1,
+    "q3Pct": 1,
+    "q4Pct": -1,
+    "timestamp": "2027-01-01T06:03:16.006Z",
+    "estimateType": "new-year-placeholder",
     "fiftyPctRule": true,
     "fiftyPctHistory": "incomplete"
   }
