@@ -172,7 +172,7 @@
     "apy": 0.0441,
     "asOfDate": "2026-12-11",
     "source": "gapFiller",
-    "timestamp": "2026-12-30T17:29:07.925Z"
+    "timestamp": "2027-01-01T16:50:24.501Z"
   },
   {
     "accountType": "Mitten Savings",
@@ -306,5 +306,19 @@
     "asOfDate": "2026-12-30",
     "source": "node-yieldFinder-json-update.js",
     "timestamp": "2026-12-30T17:29:04.969Z"
+  },
+  {
+    "accountType": "Mitten Savings",
+    "apy": 0.0441,
+    "asOfDate": "2026-12-31",
+    "source": "gapFiller",
+    "timestamp": "2027-01-01T16:50:24.501Z"
+  },
+  {
+    "accountType": "Mitten Savings",
+    "apy": 0.0441,
+    "asOfDate": "2027-01-01",
+    "source": "node-yieldFinder-json-update.js",
+    "timestamp": "2027-01-01T16:50:21.549Z"
   }
 ]
