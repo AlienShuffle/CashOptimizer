@@ -2687,7 +2687,7 @@
   {
     "ticker": "BLV",
     "source": "advisors.vanguard.com",
-    "timestamp": "2026-12-31T12:48:33.058Z",
+    "timestamp": "2026-12-31T22:30:25.619Z",
     "accountType": "Vanguard Long-Term Bond ETF",
     "thirtyDayYield": 0.0595,
     "asOfDate": "2026-12-29",
@@ -2695,5 +2695,17 @@
     "distributionYield": 0.0496,
     "yieldToMaturity": 0.0594,
     "yieldToWorst": 0.0594
+  },
+  {
+    "ticker": "BLV",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2027-01-01T08:14:48.489Z",
+    "accountType": "Vanguard Long-Term Bond ETF",
+    "thirtyDayYield": 0.0597,
+    "asOfDate": "2026-12-30",
+    "nav": 62.54,
+    "distributionYield": 0.0775,
+    "yieldToMaturity": 0.0596,
+    "yieldToWorst": 0.0596
   }
 ]
