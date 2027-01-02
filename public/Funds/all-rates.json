@@ -20,40 +20,40 @@
     "timestamp": "2026-12-31T18:12:51.387Z"
   },
   {
-    "accountType": "Inter-Term Bond ETF",
-    "asOfDate": "2026-12-30",
-    "nav": 72.79,
-    "thirtyDayYield": 0.0543,
-    "source": "Vanguard.com ETF",
     "ticker": "BIV",
-    "timestamp": "2027-01-02T02:29:07.219Z"
-  },
-  {
-    "accountType": "Long-Term Bond ETF",
-    "asOfDate": "2026-12-30",
-    "nav": 62.56,
-    "thirtyDayYield": 0.0597,
-    "source": "Vanguard.com ETF",
-    "ticker": "BLV",
-    "timestamp": "2027-01-02T02:29:07.219Z"
-  },
-  {
-    "accountType": "Total Bond Market ETF",
-    "asOfDate": "2026-12-30",
-    "nav": 70.1,
-    "thirtyDayYield": 0.0512,
-    "source": "Vanguard.com ETF",
-    "ticker": "BND",
-    "timestamp": "2027-01-02T02:29:07.219Z"
-  },
-  {
-    "accountType": "Core-Plus Bond Index ETF",
-    "asOfDate": "2026-12-30",
-    "nav": 70.73,
+    "accountType": "Vanguard Intermediate-Term Bond ETF",
+    "nav": 72.76,
     "thirtyDayYield": 0.0543,
-    "source": "Vanguard.com ETF",
+    "asOfDate": "2026-12-30",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2027-01-02T03:33:22.027Z"
+  },
+  {
+    "ticker": "BLV",
+    "accountType": "Vanguard Long-Term Bond ETF",
+    "nav": 62.54,
+    "thirtyDayYield": 0.0597,
+    "asOfDate": "2026-12-30",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2027-01-02T03:33:22.027Z"
+  },
+  {
+    "ticker": "BND",
+    "accountType": "Vanguard Total Bond Market ETF",
+    "nav": 70.06,
+    "thirtyDayYield": 0.0512,
+    "asOfDate": "2026-12-30",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2027-01-02T03:33:22.027Z"
+  },
+  {
     "ticker": "BNDP",
-    "timestamp": "2027-01-02T02:29:07.219Z"
+    "accountType": "Vanguard Core-Plus Bond Index ETF",
+    "nav": 70.62,
+    "thirtyDayYield": 0.0543,
+    "asOfDate": "2026-12-30",
+    "source": "advisors.vanguard.com",
+    "timestamp": "2027-01-02T03:33:22.027Z"
   },
   {
     "accountType": "Total World Bond ETF",
